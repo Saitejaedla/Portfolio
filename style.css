@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* Website whole background and default font */
 html {
     scroll-behavior: smooth;
@@ -247,3 +248,286 @@ nav ul li a {
         font-size: 24px;
     }
 }
+=======
+/* Website whole background and default font */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;  
+    background-color: #f2f2f2; 
+    text-align: center;
+    padding-top: 80px;
+}
+/* Main heading style */
+h1 {
+    font-size: 36px;
+    color: #333;
+}
+
+/* Paragraph style */
+p {
+    font-size: 18px;
+    color: #555;
+}
+
+nav {
+    background-color: white;
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #333;
+    font-weight: bold;
+}
+
+#about {
+    margin-top: 60px;
+    padding: 40px;
+    background-color: white;
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#about h2 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+#about p {
+    color: #555;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+#skills {
+    margin-top: 60px;
+    padding: 40px;
+}
+
+#skills h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.skill-card {
+    background-color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#projects {
+    margin-top: 60px;
+    padding: 40px;
+}
+
+#projects h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.project-card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.project-card h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.project-card p {
+    color: #555;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.project-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+#experience {
+    margin-top: 60px;
+    padding: 40px;
+}
+
+#experience h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.experience-card {
+    background-color: white;
+    width: 70%;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.experience-card h3 {
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.experience-card h4 {
+    margin-bottom: 15px;
+    color: #777;
+    font-weight: normal;
+}
+
+.experience-card ul {
+    padding-left: 20px;
+}
+
+.experience-card li {
+    margin-bottom: 10px;
+    color: #555;
+    line-height: 1.6;
+}
+
+#education {
+    margin-top: 60px;
+    padding: 40px;
+}
+
+#education h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.education-card {
+    background-color: white;
+    width: 70%;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.education-card h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.education-card p {
+    margin-bottom: 8px;
+    color: #555;
+    font-size: 17px;
+}
+
+#contact {
+    margin-top: 60px;
+    padding: 40px;
+}
+
+#contact h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.contact-card {
+    background-color: white;
+    width: 70%;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.contact-card p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.contact-card a {
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+
+    body {
+        padding-top: 120px;
+    }
+
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    nav {
+        padding: 20px 0;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    #about,
+    .project-card,
+    .experience-card,
+    .contact-card {
+        width: 95%;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+}
+
+>>>>>>> ab66ad6 (Initial portfolio with education section)
